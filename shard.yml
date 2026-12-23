@@ -1,0 +1,10 @@
+name: ara3947
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Protection Habits Coach — hands-on coach for personal insurance with weekly challenges and progress tracking (ARA 3947, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3947:
+    main: src/main.cr
