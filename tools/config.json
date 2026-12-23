@@ -1,0 +1,33 @@
+{
+ "n": 3947,
+ "name": "Protection Habits Coach",
+ "function": "hands-on coach for personal insurance with weekly challenges and progress tracking",
+ "palette": "#22d3ee",
+ "layout": "grid",
+ "port": 39470,
+ "defaults": [
+  75,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  900.0,
+  337.5,
+  50.0,
+  562.5
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 28 h24 a10 10 0 1 1 12 0 h24 v24 a10 10 0 1 0 0 12 v28 H34Z\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"7\"/></svg>"
+}
